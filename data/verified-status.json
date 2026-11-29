@@ -1,10 +1,20 @@
 {
   "version": 1,
-  "checked_at_utc": "2026-11-29T07:56:24.019364+00:00",
+  "checked_at_utc": "2026-11-29T20:52:40.368070+00:00",
   "scope": "Reviewed recent forum posts, not a complete live outage inventory",
   "official_post_dates_available": false,
   "active_status_enabled": false,
   "items": [
+    {
+      "id": "468791912",
+      "title_ar": "تناقض في عدد المشتركين في \"استوديو YouTube\".",
+      "title_en": "🚨 [FIXED] Subscriber count discrepancy on YouTube Studio",
+      "url": "https://support.google.com/youtube/thread/468791912?hl=en",
+      "status": "fixed",
+      "status_reason": "verified_original_post_fixed_confirmation",
+      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
+      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
+    },
     {
       "id": "475729475",
       "title_ar": "\"خطأ في الخادم 400\" عند محاولة الوصول إلى YouTube على نظام Android",
@@ -14,6 +24,16 @@
       "status_reason": "verified_original_post_fixed_confirmation",
       "first_seen_at": "2026-11-01T07:39:44.202865+00:00",
       "status_observed_since": "2026-11-11T22:44:16.872241+00:00"
+    },
+    {
+      "id": "463279672",
+      "title_ar": "مشكلات تتعلق بالتسميات التوضيحية للبث المباشر على YouTube",
+      "title_en": "🚨[Fixed] Issues with YouTube Livestream Captions",
+      "url": "https://support.google.com/youtube/thread/463279672?hl=en",
+      "status": "fixed",
+      "status_reason": "verified_original_post_fixed_confirmation",
+      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
+      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
     },
     {
       "id": "473433364",
@@ -32,16 +52,6 @@
       "url": "https://support.google.com/youtube/thread/420372066?hl=en",
       "status": "unverified",
       "status_reason": "known_issue_without_current_ongoing_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
-      "id": "468791912",
-      "title_ar": "تناقض في عدد المشتركين في \"استوديو YouTube\".",
-      "title_en": "🚨 [FIXED] Subscriber count discrepancy on YouTube Studio",
-      "url": "https://support.google.com/youtube/thread/468791912?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
     },
@@ -90,16 +100,6 @@
       "title_ar": "مشكلات في تسجيل الدخول إلى YouTube على أجهزة التلفزيون ووحدات تحكم الألعاب",
       "title_en": "🚨 [Fixed] Issues logging into YouTube on TVs and gaming consoles",
       "url": "https://support.google.com/youtube/thread/467480477?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
-      "id": "463279672",
-      "title_ar": "مشكلات تتعلق بالتسميات التوضيحية للبث المباشر على YouTube",
-      "title_en": "🚨[Fixed] Issues with YouTube Livestream Captions",
-      "url": "https://support.google.com/youtube/thread/463279672?hl=en",
       "status": "fixed",
       "status_reason": "verified_original_post_fixed_confirmation",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
