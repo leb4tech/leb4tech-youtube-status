@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at_utc": "2026-12-16T08:49:12.809631+00:00",
+  "checked_at_utc": "2026-12-16T21:23:15.714732+00:00",
   "scope": "Reviewed recent forum posts, not a complete live outage inventory",
   "official_post_dates_available": false,
   "active_status_enabled": false,
@@ -34,16 +34,6 @@
       "status_reason": "verified_original_post_fixed_confirmation",
       "first_seen_at": "2026-11-01T07:39:44.202865+00:00",
       "status_observed_since": "2026-11-11T22:44:16.872241+00:00"
-    },
-    {
-      "id": "467480477",
-      "title_ar": "مشكلات في تسجيل الدخول إلى YouTube على أجهزة التلفزيون ووحدات تحكم الألعاب",
-      "title_en": "🚨 [Fixed] Issues logging into YouTube on TVs and gaming consoles",
-      "url": "https://support.google.com/youtube/thread/467480477?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
     },
     {
       "id": "470158580",
@@ -86,36 +76,6 @@
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
     },
     {
-      "id": "463279672",
-      "title_ar": "مشكلات تتعلق بالتسميات التوضيحية للبث المباشر على YouTube",
-      "title_en": "🚨[Fixed] Issues with YouTube Livestream Captions",
-      "url": "https://support.google.com/youtube/thread/463279672?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
-      "id": "465617845",
-      "title_ar": "مشكلات تحميل تطبيق YouTube TV وYouTube (تقارير في المقام الأول من تكساس، الولايات المتحدة)",
-      "title_en": "🚨 [FIXED] YouTube TV & YouTube App Loading Issues (Reports primarily from Texas, US)",
-      "url": "https://support.google.com/youtube/thread/465617845?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
-      "id": "459660973",
-      "title_ar": "اختفاء تفاصيل الفيديو والتعليقات بعد الخروج من وضع ملء الشاشة",
-      "title_en": "🚨 [FIXED] Video Details and Comments Disappearing After Exiting Full Screen",
-      "url": "https://support.google.com/youtube/thread/459660973?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
       "id": "468026869",
       "title_ar": "أخطاء تحميل التحليلات في YouTube Studio",
       "title_en": "🚨 [FIXED] Analytics loading errors in YouTube Studio",
@@ -126,50 +86,10 @@
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
     },
     {
-      "id": "462538290",
-      "title_ar": "قوائم التشغيل مثل \"المشاهدة لاحقًا\" تعرض مقاطع الفيديو جزئيًا",
-      "title_en": "🚨 [Fixed] Playlists such as Watch Later partially displaying videos",
-      "url": "https://support.google.com/youtube/thread/462538290?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
-      "id": "465311618",
-      "title_ar": "غير قادر على تعديل البث المباشر عبر الهاتف المحمول على تطبيق Android الرئيسي - Creators",
-      "title_en": "🚨 [FIXED] Unable to edit mobile live streams on Android Main App - Creators",
-      "url": "https://support.google.com/youtube/thread/465311618?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
       "id": "468016641",
       "title_ar": "مشكلات الاشتراك وإدارة الاشتراكات في YouTube وYouTube TV",
       "title_en": "🚨 [FIXED] YouTube & YouTube TV signup and subscription management issues",
       "url": "https://support.google.com/youtube/thread/468016641?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
-      "id": "464770775",
-      "title_ar": "1 من 10 تصنيف مفقود في تطبيق Studio للجوال",
-      "title_en": "🚨 [FIXED] 1 of 10 ranking missing on the Studio mobile app",
-      "url": "https://support.google.com/youtube/thread/464770775?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
-      "id": "462933624",
-      "title_ar": "أخطاء البحث الصوتي عبر أجهزة متعددة",
-      "title_en": "🚨 [FIXED] Voice search errors across multiple devices",
-      "url": "https://support.google.com/youtube/thread/462933624?hl=en",
       "status": "fixed",
       "status_reason": "verified_original_post_fixed_confirmation",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
@@ -204,6 +124,76 @@
       "status_reason": "known_issue_without_current_ongoing_confirmation",
       "first_seen_at": "2026-11-12T20:51:37.952943+00:00",
       "status_observed_since": "2026-11-12T20:51:37.952943+00:00"
+    },
+    {
+      "id": "350373094",
+      "title_ar": "تقارير عن تعطل بعض خدمات اليوتيوب",
+      "title_en": "🚨 [Fixed] Reports of Some YouTube Services Down",
+      "url": "https://support.google.com/youtube/thread/350373094?hl=en",
+      "status": "fixed",
+      "status_reason": "verified_original_post_fixed_confirmation",
+      "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
+      "status_observed_since": "2026-12-16T18:00:17.031023+00:00"
+    },
+    {
+      "id": "300155212",
+      "title_ar": "تمت إزالة القنوات بسبب البريد العشوائي والممارسات الخادعة [أكتوبر 2024]",
+      "title_en": "Channels Removed for Spam & Deceptive Practices [October 2024]",
+      "url": "https://support.google.com/youtube/thread/300155212?hl=en",
+      "status": "unverified",
+      "status_reason": "insufficient_current_evidence",
+      "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
+      "status_observed_since": "2026-12-16T18:00:17.031023+00:00"
+    },
+    {
+      "id": "275733361",
+      "title_ar": "تظهر أيقونة النوتة الموسيقية بدلاً من علامة التحقق من صحة القناة",
+      "title_en": "[FIXED] Musical note icon showing instead of channel verification check mark",
+      "url": "https://support.google.com/youtube/thread/275733361?hl=en",
+      "status": "fixed",
+      "status_reason": "verified_original_post_fixed_confirmation",
+      "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
+      "status_observed_since": "2026-12-16T18:00:17.031023+00:00"
+    },
+    {
+      "id": "253178038",
+      "title_ar": "12/1/2024 يواجه المستخدمون تأخرًا في استخدام YouTube وتطبيقات الهاتف المحمول",
+      "title_en": "[FIXED] 1/12/2024 Users Experiencing Lagging on YouTube & Mobile App",
+      "url": "https://support.google.com/youtube/thread/253178038?hl=en",
+      "status": "fixed",
+      "status_reason": "verified_original_post_fixed_confirmation",
+      "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
+      "status_observed_since": "2026-12-16T18:00:17.031023+00:00"
+    },
+    {
+      "id": "262283962",
+      "title_ar": "مشاكل تحميل اليوتيوب",
+      "title_en": "YouTube Loading Issues",
+      "url": "https://support.google.com/youtube/thread/262283962?hl=en",
+      "status": "unverified",
+      "status_reason": "insufficient_current_evidence",
+      "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
+      "status_observed_since": "2026-12-16T18:00:17.031023+00:00"
+    },
+    {
+      "id": "189131039",
+      "title_ar": "[مشكلة معروفة] لا توجد تقارير عن الإيرادات في YouTube Analytics",
+      "title_en": "[KNOWN ISSUE] Missing Revenue Reporting in YouTube Analytics",
+      "url": "https://support.google.com/youtube/thread/189131039?hl=en",
+      "status": "unverified",
+      "status_reason": "insufficient_current_evidence",
+      "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
+      "status_observed_since": "2026-12-16T18:00:17.031023+00:00"
+    },
+    {
+      "id": "186859513",
+      "title_ar": "[مشكلة معروفة] 2/11/2022 مشكلات في تسجيل الدخول / تبديل الحساب",
+      "title_en": "[FIXED][KNOWN ISSUE] 11/2/2022 Sign In / Account Switching Issues",
+      "url": "https://support.google.com/youtube/thread/186859513?hl=en",
+      "status": "fixed",
+      "status_reason": "verified_original_post_fixed_confirmation",
+      "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
+      "status_observed_since": "2026-12-16T18:00:17.031023+00:00"
     }
   ]
 }
