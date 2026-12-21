@@ -1,14 +1,14 @@
 {
   "version": 1,
   "time_meaning": "Crawler observation time (UTC), not official YouTube publication or fix time",
-  "updated_at_utc": "2026-12-21T09:04:43.366249+00:00",
+  "updated_at_utc": "2026-12-21T19:04:29.559936+00:00",
   "threads": {
     "473433364": {
       "id": "473433364",
       "title_en": "🚨 [FIXED] Issues with YouTube analytics",
       "status": "fixed",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "title_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "changes": []
@@ -18,7 +18,7 @@
       "title_en": "🚨 [FIXED] Subscriber count discrepancy on YouTube Studio",
       "status": "fixed",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "title_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "changes": []
@@ -28,7 +28,7 @@
       "title_en": "🚨[FIXED] Missing Video Thumbnails & Blank Spaces on YouTube Mobile Feeds",
       "status": "fixed",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "title_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "changes": []
@@ -38,7 +38,7 @@
       "title_en": "🚨 [FIXED] Analytics loading errors in YouTube Studio",
       "status": "fixed",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "title_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "changes": []
@@ -78,7 +78,7 @@
       "title_en": "🚨 Pop up Message Sent out in Error",
       "status": "unverified",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "title_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "changes": []
@@ -128,7 +128,7 @@
       "title_en": "🚨 [Fixed] Playback buffering issues in North America",
       "status": "fixed",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "title_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "changes": []
@@ -148,7 +148,7 @@
       "title_en": "🚨 [FIXED] YouTube & YouTube TV signup and subscription management issues",
       "status": "fixed",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "title_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "changes": []
@@ -198,7 +198,7 @@
       "title_en": "🚨[FIXED] Error message when searching ‘Cristiano Ronaldo’ on YouTube",
       "status": "fixed",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "title_observed_since": "2026-10-21T20:45:38.211391+00:00",
       "changes": []
@@ -208,7 +208,7 @@
       "title_en": "🚨 [Fixed] YouTube Loading Issues",
       "status": "fixed",
       "first_seen_at": "2026-10-28T16:41:35.790193+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-10-28T21:42:04.204931+00:00",
       "title_observed_since": "2026-10-28T21:42:04.204931+00:00",
       "changes": [
@@ -231,7 +231,7 @@
       "title_en": "🚨 [FIXED] \"Server Error 400\" when trying to access YouTube on Android",
       "status": "fixed",
       "first_seen_at": "2026-11-01T07:39:44.202865+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-11-11T22:44:16.872241+00:00",
       "title_observed_since": "2026-11-11T22:44:16.872241+00:00",
       "changes": [
@@ -278,7 +278,7 @@
       "title_en": "[تم الإصلاح] 🚨 شريط البحث لا يعمل & عناصر واجهة المستخدم مفقودة في تطبيق YouTube",
       "status": "unverified",
       "first_seen_at": "2026-11-12T20:51:37.952943+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-11-12T20:51:37.952943+00:00",
       "title_observed_since": "2026-11-12T20:51:37.952943+00:00",
       "changes": []
@@ -288,7 +288,7 @@
       "title_en": "🚨 [FIXED] Troubleshoot an issue with Google Cast on VIZIO TVs",
       "status": "fixed",
       "first_seen_at": "2026-11-12T20:51:37.952943+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-11-12T20:51:37.952943+00:00",
       "title_observed_since": "2026-11-12T20:51:37.952943+00:00",
       "changes": []
@@ -298,7 +298,7 @@
       "title_en": "🚨 [Fixed] Reports of Some YouTube Services Down",
       "status": "fixed",
       "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "title_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "changes": []
@@ -308,7 +308,7 @@
       "title_en": "Channels Removed for Spam & Deceptive Practices [October 2024]",
       "status": "unverified",
       "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "title_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "changes": []
@@ -318,7 +318,7 @@
       "title_en": "[FIXED] Musical note icon showing instead of channel verification check mark",
       "status": "fixed",
       "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "title_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "changes": []
@@ -328,7 +328,7 @@
       "title_en": "[FIXED] 1/12/2024 Users Experiencing Lagging on YouTube & Mobile App",
       "status": "fixed",
       "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "title_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "changes": []
@@ -338,7 +338,7 @@
       "title_en": "YouTube Loading Issues",
       "status": "unverified",
       "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "title_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "changes": []
@@ -348,7 +348,7 @@
       "title_en": "[KNOWN ISSUE] Missing Revenue Reporting in YouTube Analytics",
       "status": "unverified",
       "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "title_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "changes": []
@@ -358,7 +358,7 @@
       "title_en": "[FIXED][KNOWN ISSUE] 11/2/2022 Sign In / Account Switching Issues",
       "status": "fixed",
       "first_seen_at": "2026-12-16T18:00:17.031023+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "title_observed_since": "2026-12-16T18:00:17.031023+00:00",
       "changes": []
@@ -368,7 +368,7 @@
       "title_en": "🚨 YouTube Shorts show 0 views or sudden drop in views",
       "status": "unverified",
       "first_seen_at": "2026-12-21T02:13:35.396764+00:00",
-      "last_seen_at": "2026-12-21T09:04:43.366249+00:00",
+      "last_seen_at": "2026-12-21T19:04:29.559936+00:00",
       "status_observed_since": "2026-12-21T02:13:35.396764+00:00",
       "title_observed_since": "2026-12-21T09:04:43.366249+00:00",
       "changes": [
