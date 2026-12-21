@@ -1,10 +1,20 @@
 {
   "version": 1,
-  "checked_at_utc": "2026-12-20T21:55:42.897937+00:00",
+  "checked_at_utc": "2026-12-21T06:16:11.612443+00:00",
   "scope": "Reviewed recent forum posts, not a complete live outage inventory",
   "official_post_dates_available": false,
   "active_status_enabled": false,
   "items": [
+    {
+      "id": "482113939",
+      "title_ar": null,
+      "title_en": "🚨 Shorts stuck at 0 views or sudden drop in views",
+      "url": "https://support.google.com/youtube/thread/482113939?hl=en",
+      "status": "unverified",
+      "status_reason": "title_not_located_uniquely",
+      "first_seen_at": "2026-12-21T02:13:35.396764+00:00",
+      "status_observed_since": "2026-12-21T02:13:35.396764+00:00"
+    },
     {
       "id": "470158580",
       "title_ar": "الصور المصغرة للفيديو والمساحات الفارغة مفقودة في خلاصات YouTube للجوال",
