@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at_utc": "2026-12-23T14:17:59.542600+00:00",
+  "checked_at_utc": "2026-12-23T23:30:19.884327+00:00",
   "scope": "Reviewed recent forum posts, not a complete live outage inventory",
   "official_post_dates_available": false,
   "active_status_enabled": false,
@@ -84,26 +84,6 @@
       "status_reason": "verified_original_post_fixed_confirmation",
       "first_seen_at": "2026-10-28T16:41:35.790193+00:00",
       "status_observed_since": "2026-10-28T21:42:04.204931+00:00"
-    },
-    {
-      "id": "468026869",
-      "title_ar": "أخطاء تحميل التحليلات في YouTube Studio",
-      "title_en": "🚨 [FIXED] Analytics loading errors in YouTube Studio",
-      "url": "https://support.google.com/youtube/thread/468026869?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
-      "id": "468016641",
-      "title_ar": "مشكلات الاشتراك وإدارة الاشتراكات في YouTube وYouTube TV",
-      "title_en": "🚨 [FIXED] YouTube & YouTube TV signup and subscription management issues",
-      "url": "https://support.google.com/youtube/thread/468016641?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
     },
     {
       "id": "441226786",
