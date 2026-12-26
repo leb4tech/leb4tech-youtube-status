@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at_utc": "2026-12-26T06:36:27.233711+00:00",
+  "checked_at_utc": "2026-12-26T13:41:44.628621+00:00",
   "scope": "Reviewed recent forum posts, not a complete live outage inventory",
   "official_post_dates_available": false,
   "active_status_enabled": false,
@@ -14,6 +14,16 @@
       "status_reason": "verified_original_post_fixed_confirmation",
       "first_seen_at": "2026-12-21T02:13:35.396764+00:00",
       "status_observed_since": "2026-12-22T08:59:52.750102+00:00"
+    },
+    {
+      "id": "471253790",
+      "title_ar": "مشكلات التخزين المؤقت للتشغيل في أمريكا الشمالية",
+      "title_en": "🚨 [Fixed] Playback buffering issues in North America",
+      "url": "https://support.google.com/youtube/thread/471253790?hl=en",
+      "status": "fixed",
+      "status_reason": "verified_original_post_fixed_confirmation",
+      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
+      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
     },
     {
       "id": "475729475",
@@ -40,16 +50,6 @@
       "title_ar": "تناقض في عدد المشتركين في \"استوديو YouTube\".",
       "title_en": "🚨 [FIXED] Subscriber count discrepancy on YouTube Studio",
       "url": "https://support.google.com/youtube/thread/468791912?hl=en",
-      "status": "fixed",
-      "status_reason": "verified_original_post_fixed_confirmation",
-      "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
-      "status_observed_since": "2026-10-21T20:45:38.211391+00:00"
-    },
-    {
-      "id": "471253790",
-      "title_ar": "مشكلات التخزين المؤقت للتشغيل في أمريكا الشمالية",
-      "title_en": "🚨 [Fixed] Playback buffering issues in North America",
-      "url": "https://support.google.com/youtube/thread/471253790?hl=en",
       "status": "fixed",
       "status_reason": "verified_original_post_fixed_confirmation",
       "first_seen_at": "2026-10-21T20:45:38.211391+00:00",
